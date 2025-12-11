@@ -1,0 +1,394 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DK Lab Test — Reliable Diagnostic & Home Collection</title>
+  <meta name="description" content="DK Lab Test - Premium diagnostic lab. Free home sample collection. Book via WhatsApp: 8910387356" />
+  <style>
+    :root{
+      --primary: #0d6efd; /* blue theme */
+      --accent: #0747d1;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --radius: 12px;
+      --container: 1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:#f7fafc;color:#0b1220;line-height:1.45}
+    .container{max-width:var(--container);margin:0 auto;padding:24px}
+    header{background:linear-gradient(90deg, rgba(13,110,253,0.08), rgba(13,110,253,0.03));backdrop-filter: blur(2px);position:sticky;top:0;z-index:60}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+    .brand h1{margin:0;font-size:20px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{background:var(--primary);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(13,110,253,0.12)}
+    .btn.secondary{background:#fff;color:var(--primary);border:1px solid rgba(13,110,253,0.12)}/* HERO */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:48px 0}
+.hero .eyebrow{display:inline-block;background:rgba(13,110,253,0.12);color:var(--primary);padding:6px 10px;border-radius:999px;font-weight:700}
+.hero h2{font-size:34px;margin:12px 0}
+.hero p{color:var(--muted);margin:0 0 18px}
+.trust{display:flex;gap:10px;align-items:center}
+.trust img{height:28px}
+.hero-card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(9,30,66,0.06)}
+.quick{display:flex;flex-direction:column;gap:12px}
+.quick .item{display:flex;gap:12px;align-items:center}
+.icon{width:44px;height:44px;border-radius:10px;background:rgba(13,110,253,0.06);display:grid;place-items:center;font-weight:700;color:var(--primary)}
+
+/* SERVICES */
+section{padding:44px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(12,21,52,0.04)}
+.card h3{margin:0 0 8px}
+.tests{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.pill{display:inline-block;padding:6px 8px;border-radius:999px;background:#f1f5f9;border:1px solid rgba(12,21,52,0.03);font-weight:600}
+
+/* PACKAGES */
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price{font-weight:900;font-size:22px}
+
+/* FAQ + CONTACT */
+.two-col{display:grid;grid-template-columns:1fr 380px;gap:24px}
+
+footer{padding:30px 0;color:var(--muted);font-size:14px}
+
+/* Responsive */
+@media(max-width:1000px){.hero{grid-template-columns:1fr 360px}.grid{grid-template-columns:repeat(2,1fr)}.packages{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr 320px}}
+@media(max-width:720px){.container{padding:16px}.hero{grid-template-columns:1fr;gap:18px;padding:28px 0}.nav{padding:12px 0}.nav nav{display:none}.grid{grid-template-columns:1fr}.packages{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.logo{width:48px;height:48px}}
+
+/* small helpers */
+.muted{color:var(--muted)}
+.center{display:flex;align-items:center;justify-content:center}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg, rgba(13,110,253,0.12), rgba(7,71,209,0.06));color:var(--primary);font-weight:700}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="brand">
+          <div class="logo" style="background:none;padding:0"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAHgCAYAAAA10dzkAAAABHNCSVQICAgIfAhkiAAAIABJREFUeF7svQe8ZEd5xvHP..." alt="DK Lab Test Logo" style="width:56px;height:56px;object-fit:contain"></div>
+          <div>
+            <h1>DK Lab Test</h1>
+            <div class="muted">Reliable Diagnostics • Free Home Collection</div>
+          </div>
+        </div>
+        <nav aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/918910387356?text=Hello%20DK%20Lab%20Test%2C%20I%20want%20to%20book%20a%20home%20collection">Book via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <span class="eyebrow">Trusted Lab</span>
+        <h2>Accurate Tests • Fast Reports • Free Home Sample Collection</h2>
+        <p class="muted">DK Lab Test provides NABL-style quality testing, trained phlebotomists, and secure digital reports. Book home collection and get fast, reliable results.</p><div style="display:flex;gap:12px;margin-top:18px;align-items:center">
+      <a class="btn" href="https://wa.me/918910387356?text=Hello%20DK%20Lab%20Test%2C%20I%20want%20to%20book%20a%20home%20collection">Book Home Collection</a>
+      <a class="btn secondary" href="#packages">View Packages</a>
+    </div>
+
+    <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
+      <div class="trust">
+        <div class="badge">Free Home Collection</div>
+        <div style="width:10px"></div>
+        <div class="muted">Call / WhatsApp: <strong>+91 89103 87356</strong></div>
+      </div>
+    </div>
+
+    <div style="margin-top:22px;display:flex;gap:10px;align-items:center">
+      <!-- Trust badges (placeholders) -->
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='32'%3E%3Crect rx='6' width='120' height='32' fill='%230e76ff'/%3E%3Ctext x='12' y='21' fill='white' font-family='Arial' font-size='12'%3ENABL%3C/text%3E%3C/svg%3E" alt="NABL" />
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='32'%3E%3Crect rx='6' width='120' height='32' fill='%2322c55e'/%3E%3Ctext x='12' y='21' fill='white' font-family='Arial' font-size='12'%3EISO%3C/text%3E%3C/svg%3E" alt="ISO" />
+    </div>
+
+  </div>
+
+  <aside class="hero-card">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong>Quick Tests</strong>
+        <div class="muted">Fast reports</div>
+      </div>
+
+      <div class="quick">
+        <div class="item"><div class="icon">Hb</div><div><strong>Complete Blood Count (CBC)</strong><div class="muted">Report within 24–48 hrs</div></div></div>
+        <div class="item"><div class="icon">Sg</div><div><strong>Blood Sugar (Fasting / PP / HbA1c)</strong><div class="muted">Diabetes monitoring</div></div></div>
+        <div class="item"><div class="icon">Lf</div><div><strong>Liver Function Test (LFT)</strong><div class="muted">Liver panel</div></div></div>
+        <div class="item"><div class="icon">Kt</div><div><strong>Kidney Function Test (KFT)</strong><div class="muted">Creatinine, Urea, Electrolytes</div></div></div>
+      </div>
+
+      <div style="display:flex;gap:8px;margin-top:6px">
+        <a class="btn" href="https://wa.me/918910387356?text=I%20want%20a%20full%20body%20checkup">Full Body Checkup</a>
+        <a class="btn secondary" href="#services">All Tests</a>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<!-- SERVICES / ALL TESTS -->
+<section id="services">
+  <h2>All Tests & Diagnostics</h2>
+  <p class="muted">Comprehensive range of lab tests for preventive health and diagnosis. Click any test to book home collection.</p>
+
+  <div class="grid" style="margin-top:18px">
+    <div class="card">
+      <h3>Basic Panels</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">Complete Blood Count (CBC)</div>
+        <div class="pill">Blood Sugar — Fasting</div>
+        <div class="pill">Blood Sugar — PP</div>
+        <div class="pill">HbA1c</div>
+        <div class="pill">Liver Function Test (LFT)</div>
+        <div class="pill">Kidney Function Test (KFT)</div>
+        <div class="pill">Lipid Profile</div>
+        <div class="pill">Thyroid Profile (T3,T4,TSH)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Infectious & Specialty</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">CRP</div>
+        <div class="pill">Urine Routine & Microscopy</div>
+        <div class="pill">Stool Routine</div>
+        <div class="pill">COVID-19 RTPCR</div>
+        <div class="pill">HIV 1 & 2</div>
+        <div class="pill">Hepatitis B & C</div>
+        <div class="pill">Malaria (Smear/Antigen)</div>
+        <div class="pill">Dengue (NS1/IgM)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Vitamins & Hormones</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">Vitamin D</div>
+        <div class="pill">Vitamin B12</div>
+        <div class="pill">Serum Iron / Ferritin</div>
+        <div class="pill">Hormone Panels (Testosterone/Estrogen)</div>
+        <div class="pill">FSH / LH</div>
+        <div class="pill">Prolactin</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Cardiac & Metabolic</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">Troponin I</div>
+        <div class="pill">CK-MB</div>
+        <div class="pill">Fasting Lipid Profile</div>
+        <div class="pill">Homocysteine</div>
+        <div class="pill">HbA1c</div>
+        <div class="pill">CRP (Cardiac)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Allergy & Immunology</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">IgE Total</div>
+        <div class="pill">Allergen Panel</div>
+        <div class="pill">Autoimmune Markers (ANA)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Micro & Culture</h3>
+      <div class="tests" style="margin-top:10px">
+        <div class="pill">Blood Culture</div>
+        <div class="pill">Urine Culture & Sensitivity</div>
+        <div class="pill">Wound Swab Culture</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICE LIST SECTION --><section id="pricelist" style="padding:60px 0">
+  <h2 style="text-align:center;font-size:32px;margin-bottom:10px">All Tests & Diagnostics</h2>
+  <p class="muted" style="text-align:center;margin-bottom:30px">Complete test list organized by category in a modern clean layout.</p> class="muted" style="text-align:center;margin-bottom:30px">Category-wise premium pricing table with clean modern cards.</p>  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px"><!-- BASIC TEST CARD -->
+<div class="card" style="border-top:6px solid var(--primary)">
+  <h3>🧪 Basic Tests</h3>
+  <div class="muted" style="margin:6px 0 14px">Essential health screening</div>
+  <ul class="muted" style="padding-left:18px;line-height:1.7">
+    <li><strong>CBC</strong> — ₹350</li>
+    <li><strong>ESR</strong> — ₹50</li>
+    <li><strong>FBS</strong> — ₹60</li>
+    <li><strong>PP</strong> — ₹60</li>
+    <li><strong>Random Glucose</strong> — ₹60</li>
+    <li><strong>Hemoglobin</strong> — ₹100</li>
+  </ul>
+  <a class="btn" style="margin-top:14px;width:100%;text-align:center" href="https://wa.me/918910387356?text=I%20want%20Basic%20Tests%20price%20details">Book Now</a>
+</div>
+
+<!-- THYROID PANEL CARD -->
+<div class="card" style="border-top:6px solid #ff3e8a">
+  <h3>🩺 Thyroid Panel</h3>
+  <div class="muted" style="margin:6px 0 14px">Hormonal balance tests</div>
+  <ul class="muted" style="padding-left:18px;line-height:1.7">
+    <li><strong>TSH</strong> — ₹300</li>
+    <li><strong>T3</strong> — ₹300</li>
+    <li><strong>T4</strong> — ₹300</li>
+    <li><strong>T3 + T4 + TSH</strong> — ₹550</li>
+    <li><strong>FT3 + FT4 + TSH</strong> — ₹700</li>
+  </ul>
+  <a class="btn" style="margin-top:14px;width:100%;text-align:center;background:#ff3e8a" href="https://wa.me/918910387356?text=I%20want%20Thyroid%20Panel%20details">Book Now</a>
+</div>
+
+<!-- DIABETES PANEL CARD -->
+<div class="card" style="border-top:6px solid #00c295">
+  <h3>🍬 Diabetes Panel</h3>
+  <div class="muted" style="margin:6px 0 14px">Sugar monitoring profile</div>
+  <ul class="muted" style="padding-left:18px;line-height:1.7">
+    <li><strong>HbA1c</strong> — ₹500</li>
+    <li><strong>FBS</strong> — ₹60</li>
+    <li><strong>PP</strong> — ₹60</li>
+  </ul>
+  <a class="btn" style="margin-top:14px;width:100%;text-align:center;background:#00c295" href="https://wa.me/918910387356?text=I%20want%20Diabetes%20Panel%20details">Book Now</a>
+</div>
+
+<!-- INFECTION PANEL CARD -->
+<div class="card" style="border-top:6px solid #ffa726">
+  <h3>🦠 Infection Panel</h3>
+  <div class="muted" style="margin:6px 0 14px">Infection-related tests</div>
+  <ul class="muted" style="padding-left:18px;line-height:1.7">
+    <li><strong>CRP</strong> — ₹450</li>
+    <li><strong>Dengue IgG</strong> — ₹800</li>
+    <li><strong>Dengue IgM</strong> — ₹800</li>
+    <li><strong>Dengue NS1</strong> — ₹800</li>
+    <li><strong>Malaria</strong> — ₹150</li>
+  </ul>
+  <a class="btn" style="margin-top:14px;width:100%;text-align:center;background:#ffa726" href="https://wa.me/918910387356?text=I%20want%20Infection%20Panel%20details">Book Now</a>
+</div>
+
+<!-- VITAMIN CARD -->
+<div class="card" style="border-top:6px solid #8b5cf6">
+  <h3>💊 Vitamin Tests</h3>
+  <div class="muted" style="margin:6px 0 14px">Deficiency & nutrition tests</div>
+  <ul class="muted" style="padding-left:18px;line-height:1.7">
+    <li><strong>Vitamin B12</strong> — ₹700</li>
+    <li><strong>Vitamin D3</strong> — ₹700</li>
+    <li><strong>Iron</strong> — ₹300</li>
+  </ul>
+  <a class="btn" style="margin-top:14px;width:100%;text-align:center;background:#8b5cf6" href="https://wa.me/918910387356?text=I%20want%20Vitamin%20Test%20details">Book Now</a>
+</div>
+
+  </div>  </section><!-- PACKAGES --><section id="packages">
+  <h2>Popular Packages</h2>
+  <p class="muted">Ready-made packages for screening and preventive health.</p>
+
+  <div class="packages" style="margin-top:18px">
+    <div class="card">
+      <h3>Full Body Basic</h3>
+      <div class="muted">Good for routine screening</div>
+      <div style="margin-top:12px" class="price">₹999</div>
+      <ul style="margin-top:10px;color:var(--muted);padding-left:18px">
+        <li>CBC, FBS, PP, LFT, KFT, Lipid</li>
+        <li>Urine Routine, Thyroid (TSH)</li>
+      </ul>
+      <div style="margin-top:12px"><a class="btn" href="https://wa.me/918910387356?text=I%20want%20to%20book%20the%20Full%20Body%20Basic%20package">Book Now</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Executive Health Check</h3>
+      <div class="muted">More comprehensive</div>
+      <div style="margin-top:12px" class="price">₹1999</div>
+      <ul style="margin-top:10px;color:var(--muted);padding-left:18px">
+        <li>Full Body Basic + Thyroid Full + Vitamin D + HbA1c</li>
+        <li>CRP, Iron Studies</li>
+      </ul>
+      <div style="margin-top:12px"><a class="btn" href="https://wa.me/918910387356?text=I%20want%20to%20book%20the%20Executive%20Health%20Check">Book Now</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Cardiac Risk Panel</h3>
+      <div class="muted">Heart health focused</div>
+      <div style="margin-top:12px" class="price">₹1499</div>
+      <ul style="margin-top:10px;color:var(--muted);padding-left:18px">
+        <li>Lipid Profile, Troponin, CK-MB, CRP</li>
+      </ul>
+      <div style="margin-top:12px"><a class="btn" href="https://wa.me/918910387356?text=I%20want%20to%20book%20the%20Cardiac%20Risk%20Panel">Book Now</a></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT / FAQ -->
+<section id="about" class="two-col">
+  <div>
+    <h2>About DK Lab Test</h2>
+    <p class="muted">DK Lab Test is committed to providing accurate diagnostic services with experienced technicians and secure digital reporting. We prioritise patient safety and follow strict sample handling protocols.</p>
+
+    <h3 style="margin-top:18px">Why choose us?</h3>
+    <ul style="color:var(--muted);padding-left:18px">
+      <li>Free Home Sample Collection across serviceable areas</li>
+      <li>Fast digital reports delivered via WhatsApp / Email</li>
+      <li>Trained phlebotomists and reliable sample transport</li>
+      <li>NABL-style quality management and external QC</li>
+    </ul>
+  </div>
+
+  <aside class="card">
+    <h3>Need help booking?</h3>
+    <p class="muted">Call or WhatsApp to schedule a home collection. Share patient name, address and preferred time.</p>
+    <div style="display:flex;gap:8px;margin-top:12px">
+      <a class="btn" href="tel:+918910387356">Call Now</a>
+      <a class="btn" href="https://wa.me/918910387356?text=Hi%20DK%20Lab%20Test%2C%20I%20want%20to%20book%20a%20home%20collection%20for%20myself">WhatsApp</a>
+    </div>
+  </aside>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact & Service Area</h2>
+  <p class="muted">Service Areas: Kolkata, South 24 Parganas, Howrah (expandable — contact us to confirm your pin code)</p>
+
+  <div style="display:flex;gap:18px;margin-top:18px;flex-wrap:wrap">
+    <div class="card" style="flex:1;min-width:280px">
+      <h3>Contact</h3>
+      <p class="muted">Phone / WhatsApp: <strong>+91 89103 87356</strong></p>
+      <p class="muted">Email: <strong>eitiyasardar@gmail.com</strong><strong>support@dklabtest.com</strong> (placeholder)</p>
+      <div style="margin-top:8px"><a class="btn" href="https://wa.me/918910387356?text=Hello%20DK%20Lab%20Test">Message on WhatsApp</a></div>
+    </div>
+
+    <div class="card" style="flex:1;min-width:280px">
+      <h3>Free Home Collection</h3>
+      <p class="muted">We offer free home sample collection across our service area. For bookings, provide name, address, phone and preferred time.</p>
+      <div style="margin-top:8px"><a class="btn" href="https://wa.me/918910387356?text=I%20want%20free%20home%20collection">Book Free Collection</a></div>
+    </div>
+
+  </div>
+</section>
+
+  </main>  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div class="muted">© DK Lab Test — All rights reserved.</div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="muted">Designed by DK Lab Test</div>
+      </div>
+    </div>
+  </footer>  <script>
+    // simple JS for future enhancements
+    // smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    });
+  </script></body>
+</html>
